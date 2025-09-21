@@ -1,0 +1,118 @@
+.top-container {
+   background-color: #e4f9f5;
+}
+.top-cloud{
+    margin-top: 40px;
+    margin-left: 75%
+}
+.lower-cloud{
+    margin-left: 200px;
+    margin-top: 100px;
+    margin-bottom: 0;
+}
+.main-heading {
+    text-align: center;
+    font-size: 3rem;
+    font-family: "Sacramento", cursive;
+    color:#66bfbf;
+}
+.sub-heading1{
+    text-align: center;
+    font-size: 1.6rem;
+    color:#66bfbf;
+    font-family: "Merriweather", serif;
+}
+.sub-heading2{
+    text-align: center;
+      font-size: 1.5rem;
+    color: #66bfbf;
+}
+.mountain{
+    display: flex;
+    justify-content: center;
+}
+.mid-container{
+    margin-top: 60px;    
+}
+.photo-wrapper {
+  width: 100%;          /* take full width of screen */
+  max-width: 100%;      /* prevent overflow */
+}
+body > div.mid-container > div:nth-child(1) > img{
+    width: 100%;
+  max-width: 250px;   /* limit size */
+  height: auto;
+  display: block;
+  border-radius: 50%;
+  margin:auto; 
+}
+
+.para{
+    text-align: center;
+    color:#40514e;
+    font-size: 1rem;
+    font-family: Merriweather, serif;
+    margin-bottom: 100px;
+}
+.space{
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    width: 4%;
+    margin: 100px auto;
+}
+.parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 50%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+}
+.coding{
+    color: #11999e;
+    font-family: "Montserrat", sans-serif;
+}
+.para2{
+    text-align: left;
+    color:#40514e;
+    font-size: 0.95rem;
+    font-family: Merriweather, serif;
+    margin-right: 120px;
+}
+.projects-name{
+    color: #11999e;
+    font-family: "Montserrat", sans-serif;
+}
+.para3{
+    text-align: left;
+    color:#40514e;
+    font-size: 0.95rem;
+    font-family: Merriweather, serif;
+}
+.last-heading{
+      text-align: center;
+     font-size: 1.5rem;
+    color: #66bfbf;
+    margin-bottom: 30px;
+}
+.btn{
+   background: #11cdd4;
+  -webkit-border-radius: 8;
+  -moz-border-radius: 8;
+  border-radius: 8px;
+  font-family: "Montserrat", sans-serif;
+  color: #ffffff;
+  font-size: 1rem;
+  text-decoration: none;
+  width: 100%;
+  max-width: 100%;
+}
+.btn:hover{
+    background: #30e3cb;
+}
+body > div.final-button > div.btn > a{
+    width: auto;
+    margin: auto;
+    
+}
